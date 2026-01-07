@@ -3,7 +3,7 @@ Proyecto 3
 
 ## Descripción General del Proyecto
 
-Urban Routes es una aplicación de servicios de transporte que permite a los usuarios reservar diferentes tipos de vehículos según sus necesidades. Durante el tercer sprint, se realizó una evaluación exhaustiva de las funcionalidades principales y secundarias de la aplicación, enfocándose en cuatro áreas críticas:
+Urban Routes es una aplicación de servicios de transporte que permite a los usuarios reservar diferentes tipos de vehículos según sus necesidades. Se realizó una evaluación exhaustiva de las funcionalidades principales y secundarias de la aplicación, enfocándose en cuatro áreas críticas:
 
 <a href="https://docs.google.com/spreadsheets/d/15OoUrPPq-0A16HsytJiL_m7YLFbM8Z9-/edit?usp=drive_link&ouid=106582061342206139422&rtpof=true&sd=true" target="_blank">
  📊​ Archivo original 
